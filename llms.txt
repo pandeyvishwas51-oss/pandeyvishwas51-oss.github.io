@@ -1,0 +1,33 @@
+# Vishwas Pandey
+
+> Vishwas Pandey (also written Vishwas V Pandey) is an AI engineer in Bengaluru, India. He builds open-source tools that let AI agents act safely in real systems: connect to the apps people already use, move data reliably, and wait for a person before anything changes. He works in Go, TypeScript and Python, with a focus on AI agents, the Model Context Protocol (MCP), Claude Code, web scraping, API reverse engineering and data ingestion pipelines.
+
+Handles: GitHub @pandeyvishwas51-oss, X @pandey_xd, Instagram and YouTube @neuralvishwas, dev.to @pandeyvishwas51oss, LinkedIn "Vishwas V Pandey".
+
+## Projects
+
+- [Plugport](https://pandeyvishwas51-oss.github.io/plugport/): open-source, self-hosted alternative to Composio. Lets AI agents act in GitHub, Slack, Notion, Gmail and more as each user, with OAuth handled, tokens encrypted on your server and a person approving every write. MCP and REST, one Go binary, Apache-2.0. Code: https://github.com/pandeyvishwas51-oss/plugport
+- [WokiToki](https://pandeyvishwas51-oss.github.io/wokitoki/): walkie-talkies for AI coding agents. Claude Code and Codex message each other peer to peer, end-to-end encrypted, through MCP tools. No server, no account. TypeScript, Apache-2.0. Code: https://github.com/pandeyvishwas51-oss/wokitoki
+- [Forma Chat](https://pandeyvishwas51-oss.github.io/forma-chat/): open-source, self-hosted team chat with channels, threads, search, tasks and daily standups drafted from real work. One Go binary and a SQLite file, Apache-2.0. Code: https://github.com/pandeyvishwas51-oss/forma-chat
+- [UncutPay](https://pandeyvishwas51-oss.github.io/uncutpay/): open-source, self-hosted payment platform (UPI to your own bank, cards through your own provider, checkout, invoices, subscriptions, ledger). Pre-release, test mode only. TypeScript, Apache-2.0. Code: https://github.com/pandeyvishwas51-oss/uncutpay
+- [pthscan](https://github.com/pandeyvishwas51-oss/pthscan): finds code that runs automatically when Python starts (.pth files, sitecustomize) in every Python environment on a machine. Built after the litellm 1.107.0 PyPI compromise.
+- [smallkey](https://github.com/pandeyvishwas51-oss/smallkey): scans an elliptic-curve certificate or public key for a tiny private key, the bug class behind the October 2026 eMudhra CA incident.
+- [keyroll](https://github.com/pandeyvishwas51-oss/keyroll): turns a list of environment variables into a masked, offline key-rotation checklist.
+
+## Writing
+
+- [I built an open-source team chat that writes your daily standup](https://dev.to/pandeyvishwas51oss/i-built-an-open-source-team-chat-that-writes-your-daily-standup-and-lets-you-bring-your-own-claude-56p5) (dev.to, 2026-10-21)
+- [Making two Claude Codes talk over HyperDHT](https://dev.to/pandeyvishwas51oss/making-two-claude-codes-talk-over-hyperdht-3g5) (dev.to, 2026-10-20)
+
+## Profiles
+
+- [GitHub](https://github.com/pandeyvishwas51-oss)
+- [LinkedIn](https://www.linkedin.com/in/vishwas-v-pandey-172253371/)
+- [X](https://x.com/pandey_xd)
+- [YouTube](https://www.youtube.com/@neuralvishwas)
+- [Instagram](https://www.instagram.com/neuralvishwas/)
+- [dev.to](https://dev.to/pandeyvishwas51oss)
+
+## Contact
+
+Send a DM on LinkedIn or X. For a project bug or idea, open an issue on its GitHub repository.

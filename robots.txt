@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# This file is the host root, so it also declares the sitemaps of the
+# project sites served under this domain.
+Sitemap: https://pandeyvishwas51-oss.github.io/sitemap.xml
+Sitemap: https://pandeyvishwas51-oss.github.io/plugport/sitemap.xml
+Sitemap: https://pandeyvishwas51-oss.github.io/wokitoki/sitemap.xml
+Sitemap: https://pandeyvishwas51-oss.github.io/forma-chat/sitemap.xml
+Sitemap: https://pandeyvishwas51-oss.github.io/uncutpay/sitemap.xml
