@@ -9,3 +9,4 @@ Sitemap: https://pandeyvishwas51-oss.github.io/wokitoki/sitemap.xml
 Sitemap: https://pandeyvishwas51-oss.github.io/forma-chat/sitemap.xml
 Sitemap: https://pandeyvishwas51-oss.github.io/uncutpay/sitemap.xml
 Sitemap: https://pandeyvishwas51-oss.github.io/LucidPad/sitemap.xml
+Sitemap: https://pandeyvishwas51-oss.github.io/oneblock/sitemap.xml
